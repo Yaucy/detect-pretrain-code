@@ -1,0 +1,11 @@
+ppl   AUC 0.4918, Accuracy 0.5147, TPR@0.1%FPR of 0.0493
+ppl/Ref_ppl (calibrate PPL to the reference model)   AUC 0.5061, Accuracy 0.5294, TPR@0.1%FPR of 0.0317
+ppl/lowercase_ppl   AUC 0.4781, Accuracy 0.5103, TPR@0.1%FPR of 0.0528
+ppl/zlib   AUC 0.5091, Accuracy 0.5194, TPR@0.1%FPR of 0.0528
+Min_5.0% Prob   AUC 0.4971, Accuracy 0.5245, TPR@0.1%FPR of 0.0387
+Min_10.0% Prob   AUC 0.5010, Accuracy 0.5226, TPR@0.1%FPR of 0.0458
+Min_20.0% Prob   AUC 0.5029, Accuracy 0.5198, TPR@0.1%FPR of 0.0423
+Min_30.0% Prob   AUC 0.4962, Accuracy 0.5191, TPR@0.1%FPR of 0.0458
+Min_40.0% Prob   AUC 0.4931, Accuracy 0.5172, TPR@0.1%FPR of 0.0493
+Min_50.0% Prob   AUC 0.4925, Accuracy 0.5153, TPR@0.1%FPR of 0.0493
+Min_60.0% Prob   AUC 0.4931, Accuracy 0.5172, TPR@0.1%FPR of 0.0493
